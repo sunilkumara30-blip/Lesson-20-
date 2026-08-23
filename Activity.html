@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Declartion</title>
+</head>
+<body>
+    <center>
+        <h1 style="color: green;">Codingal Education</h1>
+        <h3>Fucntion Declaration</h3>
+
+       
+  
+    </center>
+        <button onclick="myfunction(5)">Execute JS function</button>
+        <p id="idea"></p>
+    <p>A function can access varuavkes defined inside the function</p>
+    <button type="button" onclick="myFunction()">Click Me!</button>
+    <p id="demo"></p>
+    
+
+    <script>
+        function myfunction(x, y)
+
+        {
+            if (y=== undefined)  {
+         y = 2;
+            }
+            document.getElementById("idea").innerHTML = x * y;
+        }
+    var b = 5;
+    function myFunction() {
+        var a = 4;
+        document.getElementById("demo").innerHTML = b + a;
+
+    }
+
+
+
+
+    </script>
+</body>
+</html>
